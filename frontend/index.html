@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>api almacen de ropa</title>
+</head>
+<body>
+
+</body>
+</html>  <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Productos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>bienbenido</h1>
+
+        <!-- Formulario de producto -->
+        <form id="productForm">
+            <input type="hidden" id="productId" value="">
+            <input type="text" id="name" placeholder="Nombre" required>
+            <input type="text" id="category" placeholder="Categoría" required>
+            <input type="number" id="size" placeholder="Talla" required>
+            <input type="text" id="color" placeholder="Color" required>
+            <input type="number" id="price" placeholder="Precio" step="0.01" required>
+            <input type="number" id="stock" placeholder="Stock" required>
+            <button type="submit">Guardar</button>
+        </form>
+
+        <!-- Tabla de productos -->
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Categoría</th>
+                    <th>Talla</th>
+                    <th>Color</th>
+                    <th>Precio</th>
+                    <th>Stock</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="productsTable">
+                <!-- Productos se agregan dinámicamente -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
